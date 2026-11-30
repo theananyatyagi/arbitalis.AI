@@ -1,0 +1,6 @@
+{
+  "name": "Arbitalis AI",
+  "description": "Agentic legal intelligence and multi-agent commercial arbitration platform for complex disputes, evidence analysis, and verifiable legal drafting.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
